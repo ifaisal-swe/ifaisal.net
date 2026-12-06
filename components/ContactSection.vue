@@ -19,10 +19,15 @@
           <AppIcon name="github" class="w-4 h-4" />
         </a>
       </li>
+      <li>
+        <a href="https://www.credly.com/users/faisal-almutairi.193a20d3" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Credly">
+          <AppIcon name="award" class="w-4 h-4" />
+        </a>
+      </li>
     </ul>
-    <a href="mailto:faisal@ifaisal.net" class="contact-link mt-3 text-ink">
+    <a href="mailto:ifaisalomutairi@gmail.com" class="contact-link mt-3 text-ink">
       <AppIcon name="mail" class="w-4 h-4" />
-      faisal@ifaisal.net
+      ifaisalomutairi@gmail.com
     </a>
   </section>
 </template>

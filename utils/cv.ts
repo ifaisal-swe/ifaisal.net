@@ -9,14 +9,15 @@ interface CvEntryData {
 
 export const cv = {
   name: 'Faisal AlMutairi',
-  headline: 'Software Engineer',
+  headline: 'Software/Full Stack Engineer',
   contacts: [
     { label: 'Saudi Arabia' },
     { label: '+966 57 027 2104', href: 'tel:+966570272104' },
-    { label: 'faisal@ifaisal.net', href: 'mailto:faisal@ifaisal.net' },
+    { label: 'ifaisalomutairi@gmail.com', href: 'mailto:ifaisalomutairi@gmail.com' },
     { label: 'linkedin.com/in/ifaisal-swe', href: 'https://www.linkedin.com/in/ifaisal-swe/' },
     { label: 'github.com/ifaisal-swe', href: 'https://github.com/ifaisal-swe' },
     { label: 'ifaisal.net', href: 'https://ifaisal.net' },
+    { label: 'Credly', href: 'https://www.credly.com/users/faisal-almutairi.193a20d3' },
   ] satisfies CvContact[],
   summary:
     'Software Engineer focused on creating and improving tech products, with experience in web development, backend APIs, database-driven systems, and AI-enabled features. Strong with TypeScript, JavaScript, React, Next.js, Nuxt, Supabase, PostgreSQL, MySQL, REST APIs, debugging, and deployment workflows.',
@@ -79,5 +80,9 @@ export const cv = {
       ],
     },
   ] satisfies CvEntryData[],
+  certifications: [
+    'Professional Scrum Developer™ I (PSD I) by Scrum.org, Dec 2026',
+    'Red Hat Application Development I: Programming in Java EE (AD183 - RHA) - Ver. 7.0 by Red Hat, May 2026',
+  ] satisfies CvBullet[],
   languages: 'Arabic (Native), English (Fluent)',
 }

@@ -19,5 +19,6 @@ useHead({
         © 2026 Faisal AlMutairi
       </p>
     </footer>
+    <VisitorCounter v-if="!fullScreen" />
   </div>
 </template>

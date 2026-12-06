@@ -38,7 +38,7 @@ const services = [
     </ul>
     <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
       <a
-        href="mailto:faisal@ifaisal.net?subject=Service%20request"
+        href="mailto:ifaisalomutairi@gmail.com?subject=Service%20request"
         class="inline-flex items-center gap-2 h-10 px-4 rounded-[10px] bg-primary text-on-primary text-sm font-semibold transition-colors hover:bg-primary-dark"
       >
         <AppIcon name="mail" class="w-4 h-4" />
@@ -46,7 +46,7 @@ const services = [
       </a>
       <p class="text-ink-muted">
         Email me at
-        <a href="mailto:faisal@ifaisal.net" class="text-primary font-semibold hover:text-primary-dark">faisal@ifaisal.net</a>
+        <a href="mailto:ifaisalomutairi@gmail.com" class="text-primary font-semibold hover:text-primary-dark">ifaisalomutairi@gmail.com</a>
       </p>
     </div>
   </section>

@@ -50,6 +50,10 @@ onBeforeUnmount(() => window.removeEventListener('resize', fitToWidth))
           </CvEntry>
         </CvSection>
 
+        <CvSection title="Certifications">
+          <CvBullets :items="cv.certifications" />
+        </CvSection>
+
         <CvSection title="Education">
           <CvEntry v-for="e in cv.education" :key="e.title" :title="e.title" :date="e.date">
             <CvBullets :items="e.bullets" />

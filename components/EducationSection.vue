@@ -11,9 +11,14 @@ const education = {
   <section id="education" class="pt-12">
     <SectionTitle title="Education" />
     <div class="flex gap-4">
-      <span class="w-11 h-11 shrink-0 rounded-[10px] border border-line bg-tile text-primary flex items-center justify-center">
-        <AppIcon name="graduation-cap" class="w-5 h-5" />
-      </span>
+      <img
+        src="/logos/university-of-jeddah.svg"
+        alt="University of Jeddah logo"
+        width="72"
+        height="72"
+        loading="lazy"
+        class="w-[72px] h-[72px] shrink-0 object-contain"
+      />
       <div>
         <h3 class="text-lg font-semibold leading-snug">{{ education.school }}</h3>
         <p class="text-ink-muted mt-0.5">{{ education.degree }}</p>

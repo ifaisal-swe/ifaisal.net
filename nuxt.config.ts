@@ -1,12 +1,19 @@
 import tailwindcss from '@tailwindcss/vite'
 
-const description = 'Faisal AlMutairi, Software Engineer.'
-const analyticsId = 'G-V3VZYJF4C6'
+const description = 'Faisal AlMutairi, Software/Full Stack Engineer.'
+const analyticsId = 'G-EKMVNHCNPQ'
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-11-05',
   devtools: { enabled: false },
   css: ['~/assets/css/main.css'],
+  // Server-only secrets for the visitor counter, set with NUXT_GA_PROPERTY_ID,
+  // NUXT_GA_CLIENT_EMAIL and NUXT_GA_PRIVATE_KEY. Never exposed to the browser.
+  runtimeConfig: {
+    gaPropertyId: '',
+    gaClientEmail: '',
+    gaPrivateKey: '',
+  },
   vite: {
     plugins: [tailwindcss()],
   },

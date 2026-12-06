@@ -84,7 +84,7 @@ To build your own site from this code:
 
 Found a bug or a typo? Open an [issue](https://github.com/ifaisal-swe/ifaisal.net/issues) or a pull request. Please don't send changes to my personal content (experience, projects or blog posts).
 
-For security issues, email **faisal@ifaisal.net** instead of opening a public issue.
+For security issues, email **ifaisalomutairi@gmail.com** instead of opening a public issue.
 
 ## License
 

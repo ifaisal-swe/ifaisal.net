@@ -1,6 +1,29 @@
 <script setup lang="ts">
 const projects = [
   {
+    logo: '/logos/sanad.png',
+    logoInset: true,
+    title: 'Sanad',
+    subtitle: 'Graduation project, academy creator platform with an AI Studio',
+    dates: 'Dec 2025 - Dec 2026',
+    stats: ['University of Jeddah', 'Team of 5'],
+    video: {
+      src: '/videos/sanad.mp4',
+      poster: '/videos/sanad-poster.jpg',
+      label: 'Sanad showcase video',
+    },
+    points: [
+      'Built the AI Studio inside Sanad, which turns an instructor\'s course idea into a full course with animated, narrated lesson videos',
+      'AI agents draft the course brief, syllabus, each lesson and its quiz, and a final exam, and the instructor reviews and edits every step before publishing',
+      'Each lesson becomes a storyboard of scenes (slides) with visuals and narration, and instructors manage every scene on its own: edit it, or regenerate it with an extra instruction',
+      'Scenes are connected with animated transitions (fade, slide, wipe) across 11 scene types such as title, diagram, code, stat, timeline and comparison',
+      'Added voice to the motion: ElevenLabs narration for each scene, with its timestamps turned into word-synced captions in Arabic and English',
+      'A background worker renders the storyboards into MP4 lesson videos with Remotion, and publishing adds the videos, a PowerPoint reading deck and the quizzes to the course',
+      'The platform also gives each instructor a branded academy on its own subdomain, with a course chatbot (RAG), flashcards, study plans and live sessions for students',
+    ],
+    technologies: ['Next.js', 'React', 'Supabase', 'PostgreSQL', 'pgvector', 'Mastra', 'OpenRouter', 'Remotion', 'ElevenLabs', 'LiveKit', 'Tailwind CSS'],
+  },
+  {
     logo: '/logos/suhol.png',
     logoInset: true,
     title: 'Suhol',
